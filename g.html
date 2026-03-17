@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gathr - One Platform, Three Powerful Tools</title>
+
+  <!-- Tailwind CSS v3+ CDN with plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 min-h-screen flex flex-col items-center">
+
+  <!-- Hero Section -->
+  <section class="w-full max-w-md px-6 pt-12 pb-8 text-center">
+    <h1 class="text-3xl font-extrabold text-[#0095E5] leading-tight mb-6">
+      One platform.<br />
+      Three powerful tools.
+    </h1>
+    <p class="text-gray-600 text-base leading-relaxed font-medium">
+      Whether you’re collecting group money, selling event tickets, or running a campus business — Gathr replaces screenshots and spreadsheets with a single smart link.
+    </p>
+  </section>
+
+  <!-- Features Grid -->
+  <main class="w-full max-w-md px-5 flex flex-col gap-4">
+
+    <!-- Top row - 2 columns -->
+    <div class="grid grid-cols-2 gap-4">
+
+      <!-- Group Collections Card -->
+      <article class="feature-card rounded-2xl p-5 flex flex-col items-start h-full bg-white border border-gray-200 shadow-md hover:shadow-lg active:scale-[0.98] transition-transform duration-200">
+        <div class="mb-4 text-3xl">
+          <svg class="w-8 h-8 text-[#0095E5]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"></path>
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-1">Group Collections</h3>
+        <p class="text-gray-400 text-sm leading-tight">Class dues, trips & dinners</p>
+      </article>
+
+      <!-- Event Tickets Card -->
+      <article class="feature-card rounded-2xl p-5 flex flex-col items-start h-full bg-white border border-gray-200 shadow-md hover:shadow-lg active:scale-[0.98] transition-transform duration-200">
+        <div class="mb-4 text-3xl">
+          <svg class="w-8 h-8 text-[#8EACFF]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 10V6c0-1.1-.9-2-2-2H4c-1.1 0-1.99.9-1.99 2v4c1.1 0 2 .9 2 2s-.9 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z"></path>
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-1">Event Tickets</h3>
+        <p class="text-gray-400 text-sm leading-tight">Sell Tickets, Scan at the door</p>
+      </article>
+
+    </div>
+
+    <!-- Bottom row - Full width card -->
+    <article class="feature-card rounded-2xl p-6 flex flex-col items-start bg-white border border-gray-200 shadow-md hover:shadow-lg active:scale-[0.98] transition-transform duration-200">
+      <div class="mb-4 text-3xl">
+        <svg class="w-8 h-8 text-[#0095E5]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"></path>
+        </svg>
+      </div>
+      <h3 class="font-bold text-lg mb-1">Campus business</h3>
+      <p class="text-gray-400 text-sm">Food, Thrifts & accessories</p>
+    </article>
+
+  </main>
+
+  <!-- Sticky Footer -->
+  <footer class="w-full max-w-md px-5 mt-auto pt-10 pb-10 flex items-center justify-between">
+    <div class="max-w-[180px]">
+      <p class="text-gray-500 text-sm leading-snug">
+        Still using Whatsapp and screenshots?
+        <a class="text-[#0095E5] font-semibold hover:underline" href="#">There is a better way</a>
+      </p>
+    </div>
+
+    <!-- Primary CTA Button -->
+    <button class="bg-[#0095E5] text-white font-bold py-3.5 px-5 rounded-full flex items-center gap-2 shadow-lg active:opacity-90 transition-opacity hover:bg-[#0080c7]">
+      Try Gathr now
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.75 15l3-3m0 0l-3-3m3 3h-7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </button>
+  </footer>
+
+</body>
+</html>
